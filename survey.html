@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>수학 수업 설문조사</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>수학 수업 설문조사</h1>
+
+      <form id="survey-form">
+        <div class="question">
+          <p>1. 나는 수학 수업이 흥미롭다고 느낀다.</p>
+          <select name="q1" required>
+            <option value="">선택</option>
+            <option value="1">전혀 그렇지 않다</option>
+            <option value="2">그렇지 않다</option>
+            <option value="3">보통이다</option>
+            <option value="4">그렇다</option>
+            <option value="5">매우 그렇다</option>
+          </select>
+        </div>
+
+        <div class="question">
+          <p>2. 수학 문제를 해결할 때 자신감을 느낀다.</p>
+          <select name="q2" required>
+            <option value="">선택</option>
+            <option value="1">전혀 그렇지 않다</option>
+            <option value="2">그렇지 않다</option>
+            <option value="3">보통이다</option>
+            <option value="4">그렇다</option>
+            <option value="5">매우 그렇다</option>
+          </select>
+        </div>
+
+        <div class="question">
+          <p>3. 수학은 나의 진로에 도움이 된다고 생각한다.</p>
+          <select name="q3" required>
+            <option value="">선택</option>
+            <option value="1">전혀 그렇지 않다</option>
+            <option value="2">그렇지 않다</option>
+            <option value="3">보통이다</option>
+            <option value="4">그렇다</option>
+            <option value="5">매우 그렇다</option>
+          </select>
+        </div>
+
+        <div class="question">
+          <p>4. 수학 수업 시간에 적극적으로 참여한다.</p>
+          <select name="q4" required>
+            <option value="">선택</option>
+            <option value="1">전혀 그렇지 않다</option>
+            <option value="2">그렇지 않다</option>
+            <option value="3">보통이다</option>
+            <option value="4">그렇다</option>
+            <option value="5">매우 그렇다</option>
+          </select>
+        </div>
+
+        <div class="question">
+          <p>5. 수학을 배우는 것은 가치 있다고 느낀다.</p>
+          <select name="q5" required>
+            <option value="">선택</option>
+            <option value="1">전혀 그렇지 않다</option>
+            <option value="2">그렇지 않다</option>
+            <option value="3">보통이다</option>
+            <option value="4">그렇다</option>
+            <option value="5">매우 그렇다</option>
+          </select>
+        </div>
+
+        <button type="submit">설문 제출</button>
+      </form>
+    </div>
+
+    <script type="module" src="/src/surveyMain.js"></script>
+  </body>
+</html>

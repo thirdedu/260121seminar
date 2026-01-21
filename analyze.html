@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>분석 페이지</title>
+    <link rel="stylesheet" href="/styles.css" />
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>설문 결과 분석</h1>
+
+      <!-- 설문 결과 그래프 -->
+      <canvas id="surveyChart" height="200"></canvas>
+
+      <hr />
+
+      <h2>업로드된 이미지</h2>
+      <div id="image-gallery" class="gallery"></div>
+    </div>
+
+    <script type="module" src="/src/analyzeMain.js"></script>
+  </body>
+</html>

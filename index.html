@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>설문조사 Web App</h1>
+
+      <!-- 로그인 영역 -->
+      <div id="login-section">
+        <button id="google-login-btn">Google 로그인</button>
+      </div>
+
+      <!-- 로그인 후 메뉴 -->
+      <div id="menu-section" class="hidden">
+        <p id="user-info"></p>
+
+        <button onclick="location.href='survey.html'">
+          설문조사 페이지
+        </button>
+
+        <button onclick="location.href='image.html'">
+          이미지 업로드 페이지
+        </button>
+
+        <button onclick="location.href='analyze.html'">
+          분석 페이지
+        </button>
+
+        <hr />
+
+        <button id="logout-btn" class="secondary">로그아웃</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/indexMain.js"></script>
+  </body>
+</html>

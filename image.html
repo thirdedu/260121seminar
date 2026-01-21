@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이미지 업로드</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>이미지 업로드</h1>
+
+      <form id="image-form">
+        <div class="question">
+          <label>문항 ID</label>
+          <input type="text" id="item-id" required />
+        </div>
+
+        <div class="question">
+          <label>대상 학년</label>
+          <select id="grade" required>
+            <option value="">선택</option>
+            <option value="1">고1</option>
+            <option value="2">고2</option>
+            <option value="3">고3</option>
+          </select>
+        </div>
+
+        <div class="question">
+          <label>영역</label>
+          <select id="domain" required>
+            <option value="">선택</option>
+            <option value="대수">대수</option>
+            <option value="기하">기하</option>
+            <option value="확률과 통계">확률과 통계</option>
+            <option value="미적분">미적분</option>
+          </select>
+        </div>
+
+        <div class="question">
+          <label>이미지 파일</label>
+          <input type="file" id="image-file" accept="image/*" required />
+        </div>
+
+        <button type="submit">업로드</button>
+      </form>
+    </div>
+
+    <script type="module" src="/src/imageMain.js"></script>
+  </body>
+</html>
